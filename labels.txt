@@ -1,0 +1,11 @@
+Alternaria
+Anthracnose
+Bacterial_Blight
+Cercospora
+Healthy
+Koleroga
+diseased plants
+healthy Arecaut
+healthy plants
+normal
+unknown

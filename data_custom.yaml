@@ -1,0 +1,13 @@
+train: D:\YoloAllProjects\Projects\Apple_Orange_yolo\dataset\train
+val: D:\YoloAllProjects\Projects\Apple_Orange_yolo\dataset\val
+
+nc: 9
+names: [ "Alternaria",
+	"Anthracnose",
+	"Bacterial_Blight",
+	"Cercospora",
+	"Diseased_plants",
+	"Health_arecanut",
+	"Healthy_plants",
+	"Healthy_pomogranite",
+	"Koleroga" ]

@@ -1,0 +1,11 @@
+Fertilizer Name,Type,NPK Ratio,N,P,K,Unit_Price,Stock_Quantity,Form,Manufacturer
+Urea,Nitrogenous,46-0-0,46,0,0,2860,5000,Granular,AgriChem Solutions
+Diammonium Phosphate (DAP),Phosphatic,18-46-0,18,46,0,3168,3500,Granular,GlobalAgri Corp
+Muriate of Potash (MOP),Potassic,0-0-60,0,0,60,2112,6000,Powder,Potash Minerals Co.
+Complete Blend,NPK Compound,15-15-15,15,15,15,3740,2500,Granular,Green Harvest Inc.
+Ammonium Sulfate,Nitrogenous,21-0-0,21,0,0,2596,4200,Crystalline,Fertilizers Unlimited
+Triple Superphosphate (TSP),Phosphatic,0-46-0,0,46,0,3036,1800,Powder,PhosphoAgri S.A.
+Potassium Nitrate,NPK Compound,13-0-44,13,0,44,4180,1200,Prills,Specialized Fertilizers Ltd.
+Calcium Ammonium Nitrate (CAN),Nitrogenous,27-0-0,27,0,0,2992,3100,Granular,EuroFertil Group
+Monoammonium Phosphate (MAP),Phosphatic,11-52-0,11,52,0,3344,2900,Granular,GlobalAgri Corp
+Gypsum,Soil Amendment,0-0-0,0,0,0,528,8000,Powder,Soil Enrichment Co.
